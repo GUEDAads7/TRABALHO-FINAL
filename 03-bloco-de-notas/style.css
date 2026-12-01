@@ -1,0 +1,11 @@
+* { box-sizing: border-box; }
+body { margin: 0; padding: 24px; background: #f1f4f8; font-family: Arial, sans-serif; }
+.app { max-width: 760px; margin: auto; padding: 24px; background: white; border-radius: 14px; box-shadow: 0 8px 28px #0002; }
+input, textarea { display: block; width: 100%; margin: 10px 0; padding: 12px; border: 1px solid #cbd5e1; border-radius: 8px; font: inherit; }
+textarea { min-height: 130px; resize: vertical; }
+button { padding: 10px 14px; margin: 4px; border: 0; border-radius: 7px; background: #2563eb; color: white; cursor: pointer; }
+button.delete { background: #b42318; }
+#notes { list-style: none; padding: 0; }
+.note { margin: 12px 0; padding: 14px; border: 1px solid #dbe2ea; border-radius: 9px; }
+.note h3 { margin: 0 0 8px; }
+.note p { white-space: pre-wrap; }
