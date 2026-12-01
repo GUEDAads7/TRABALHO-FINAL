@@ -1,25 +1,82 @@
+
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
-    <title>Cronometro</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cronômetro</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: linear-gradient(135deg, #141e30, #243b55);
+            color: white;
+            text-align: center;
+            padding-top: 100px;
+            min-height: 100vh;
+            box-sizing: border-box;
+            margin: 0;
+        }
+
+        h1 {
+            font-size: 35px;
+        }
+
+        #visor {
+            font-size: 50px;
+            color: #00e5ff;
+            background: #1b263b;
+            padding: 20px;
+            border-radius: 15px;
+            max-width: 300px;
+            margin: 20px auto;
+        }
+
+        button {
+            padding: 12px 20px;
+            margin: 5px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+            color: white;
+            background: #087e8b;
+        }
+
+        button:hover {
+            opacity: 0.8;
+        }
+
+        #paradas {
+            list-style: none;
+            padding: 0;
+        }
+
+        #paradas li {
+            background: #1b263b;
+            margin: 8px auto;
+            padding: 10px;
+            border-radius: 8px;
+            max-width: 250px;
+        }
+    </style>
 </head>
+
 <body>
 
-    <h1>Cronometro</h1>
+    <h1></h1>
 
-    <h2 id="visor">00:00:00</h2>
+    <h2 id="visor"></h2>
 
     <button onclick="iniciar()">Iniciar</button>
     <button onclick="pausar()">Pausar</button>
     <button onclick="parar()">Zerar</button>
 
     <h3>Paradas</h3>
+
     <ul id="paradas"></ul>
 
     <script src="script.js"></script>
-  
-    
 
 </body>
 </html>
