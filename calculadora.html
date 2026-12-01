@@ -133,12 +133,12 @@
             let expressao = document.getElementById("visor").value;
 
             if (expressao === "") {
-                alert("Digite uma expressão!");
+                alert("Digite uma expressao!");
                 return;
             }
 
             if (!/^[0-9+\-*/().\s]+$/.test(expressao)) {
-                alert("Expressão inválida!");
+                alert("Expressao invalida!");
                 return;
             }
 
@@ -146,14 +146,14 @@
                 let resultado = eval(expressao);
 
                 if (!Number.isFinite(resultado)) {
-                    alert("Operação inválida!");
+                    alert("Operacao invalida!");
                     return;
                 }
 
                 document.getElementById("visor").value = resultado;
 
             } catch {
-                alert("Erro no cálculo!");
+                alert("Erro no calculo!");
             }
         }
 
