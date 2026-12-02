@@ -1,0 +1,119 @@
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #eaf5f3;
+  color: #222;
+  margin: 0;
+}
+
+
+header {
+  background-color: #0f766e;
+  color: white;
+  text-align: center;
+  padding: 20px 16px;
+}
+
+header h1 {
+  font-family: Georgia, serif;
+  font-weight: normal;
+  margin: 0;
+}
+
+/* ----- principal ----- */
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 24px;
+}
+
+.lista {
+  flex: 1 1 240px;
+}
+
+.editor {
+  flex: 2 1 320px;
+}
+
+
+button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 4px;
+  background-color: #fb923c;
+  color: #222;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #fdba74;
+}
+
+.perigo {
+  background-color: #b91c1c;
+  color: white;
+}
+
+.perigo:hover {
+  background-color: #dc2626;
+}
+
+
+#botaoNova {
+  width: 100%;
+  margin-bottom: 12px;
+}
+
+.item {
+  background-color: white;
+  border: 1px solid #c5dedb;
+  border-left: 4px solid #fb923c;
+  border-radius: 6px;
+  padding: 10px;
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+
+.item:hover {
+  background-color: #f4fbfa;
+}
+
+.item.ativa {
+  border-left-color: #0f766e;
+  background-color: #d9efec;
+  font-weight: bold;
+}
+
+.vazio {
+  color: #555;
+}
+
+
+.editor input,
+.editor textarea {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #c5dedb;
+  border-radius: 4px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+}
+
+.editor textarea {
+  height: 280px;
+  resize: vertical;
+}
+
+.botoes {
+  display: flex;
+  gap: 8px;
+}
+
+#mensagem {
+  color: #555;
+}

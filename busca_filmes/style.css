@@ -1,0 +1,106 @@
+/* ----- Geral ----- */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #eaf5f3;
+  color: #222;
+  margin: 0;
+}
+
+/* ----- Faixa de cima (título + busca) ----- */
+header {
+  background-color: #0f766e;
+  color: white;
+  text-align: center;
+  padding: 24px 16px;
+}
+
+header h1 {
+  font-family: Georgia, serif;
+  font-weight: normal;
+  margin: 0 0 16px;
+}
+
+/* ----- Busca ----- */
+.busca {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.busca input {
+  padding: 10px;
+  width: 280px;
+  border: none;
+  border-radius: 4px;
+  font-size: 15px;
+}
+
+.busca button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 4px;
+  background-color: #fb923c;
+  color: #222;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.busca button:hover {
+  background-color: #fdba74;
+}
+
+#mensagem {
+  text-align: center;
+  color: #555;
+  margin: 16px;
+}
+
+/* ----- Grade de filmes ----- */
+.grade {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+  padding: 0 24px 24px;
+}
+
+/* ----- Card de cada filme ----- */
+/* O card tem 2 colunas: pôster na esquerda e informações na direita */
+.card {
+  background-color: white;
+  border: 1px solid #c5dedb;
+  border-top: 4px solid #fb923c;
+  border-radius: 6px;
+  padding: 12px;
+  display: grid;
+  grid-template-columns: 100px 1fr;
+  column-gap: 14px;
+  align-content: start;
+}
+
+/* O pôster ocupa as 5 linhas da coluna da esquerda */
+.card img {
+  grid-column: 1;
+  grid-row: 1 / span 5;
+  width: 100px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 3px;
+}
+
+/* Título e textos ficam na coluna da direita */
+.card h3,
+.card p {
+  grid-column: 2;
+}
+
+.card h3 {
+  font-family: Georgia, serif;
+  color: #0f766e;
+  margin: 0 0 6px;
+}
+
+.card p {
+  font-size: 14px;
+  color: #444;
+  margin: 3px 0;
+}

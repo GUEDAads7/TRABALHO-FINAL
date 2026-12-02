@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buscador de Filmes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Faixa de cima com o título e a busca -->
+  <header>
+    <h1>Buscador de Filmes</h1>
+
+    <div class="busca">
+      <input type="text" id="campoBusca" placeholder="Digite o nome de um filme...">
+      <button id="botaoBuscar">Buscar</button>
+    </div>
+  </header>
+
+  <!-- Mensagens (carregando, erro, etc.) -->
+  <p id="mensagem"></p>
+
+  <!-- Aqui o JavaScript vai colocar os cards dos filmes -->
+  <div id="resultado" class="grade"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
